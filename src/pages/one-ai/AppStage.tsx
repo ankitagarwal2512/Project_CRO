@@ -143,6 +143,9 @@ const DOT_ICONS = {
   clock: ["..XXXXX..", ".X.....X.", "X...X...X", "X...X...X", "X...XXX.X", "X.......X", "X.......X", ".X.....X.", "..XXXXX.."],
   speed: ["...XXXXXX", ".......XX", "......X.X", ".....X..X", "....X...X", "...X.....", "..X......", ".X.......", "X........"],
   bars: [".......XX", ".......XX", "....XX.XX", "....XX.XX", ".XX.XX.XX", ".XX.XX.XX", ".XX.XX.XX", ".........", "XXXXXXXXX"],
+  phone: ["..XXXXX..", "..X...X..", "..X...X..", "..X...X..", "..X...X..", "..X...X..", "..XXXXX..", "..XX.XX..", "..XXXXX.."],
+  /* a candidate pool: one person in front, two behind */
+  people: ["...XXX...", "...XXX...", "XX.....XX", "XX.XXX.XX", "..XXXXX..", "XXXXXXXXX", "XXXXXXXXX", "XXXXXXXXX", "........."],
 };
 
 /* lit dots switch on in a quick scan once the row reveals; unlit dots stay as a faint grid */
@@ -172,14 +175,15 @@ function DotIcon({ name, delay }: { name: keyof typeof DOT_ICONS; delay: number 
   );
 }
 
-/* Proof points from the sales deck (docs/one-ai-page-content.md): what it does (110+ tasks),
-   the outcome (92%, 3×) and the scale (5 Cr+ = 3 Cr+ a month on web and InboxforHR plus
-   2 Cr+ on mobile). */
+/* Proof points, in the order the page tells the story: everyday use (8 Lakh+ daily active
+   users on the mobile app, deck slide 12) and the volume it clears (5 Cr+ = 3 Cr+ a month on
+   web and InboxforHR plus 2 Cr+ on mobile), then the AI Interviewer section's outcomes
+   (92% less screening time, 200 candidates in 2 hours). */
 const STAGE_STATS: { icon: keyof typeof DOT_ICONS; to: number; suf: string; dec: number; label: string }[] = [
-  { icon: "mic", to: 110, suf: "+", dec: 0, label: "HR tasks done by voice or text" },
-  { icon: "clock", to: 92, suf: "%", dec: 0, label: "Less screening time per role" },
-  { icon: "speed", to: 3, suf: "×", dec: 0, label: "Faster hiring, 18 → 6 days" },
+  { icon: "phone", to: 8, suf: " Lakh+", dec: 0, label: "Daily active users" },
   { icon: "bars", to: 5, suf: " Cr+", dec: 0, label: "HR tasks a month on HROne" },
+  { icon: "clock", to: 92, suf: "%", dec: 0, label: "Less screening time per role" },
+  { icon: "people", to: 200, suf: "", dec: 0, label: "Candidates screened in 2 hours" },
 ];
 
 function useDoto() {
