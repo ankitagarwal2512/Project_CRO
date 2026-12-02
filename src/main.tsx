@@ -16,6 +16,8 @@ const V7 = lazy(() => import('./variants/v7/App'))
 const SalaryCalculator = lazy(() => import('./pages/salary-calculator/App'))
 const OneAi = lazy(() => import('./pages/one-ai/AppStage'))
 const Pricing = lazy(() => import('./pages/pricing/App'))
+const StateOfHrTech = lazy(() => import('./pages/state-of-hr-tech/App'))
+const OcmScore = lazy(() => import('./pages/state-of-hr-tech/OcmScore'))
 
 /* Each entry under src/variants/ is a FULL, independent copy of the page — its own
    App, Chrome, ProductShowcase and Trust — so edits to one variation cannot leak into
@@ -53,6 +55,8 @@ const Pricing = lazy(() => import('./pages/pricing/App'))
    "/salary-calculator"         – the redesigned salary calculator inner page
    "/one-ai"                    – HROne AI agents product page (replaces the live One AI page)
    "/pricing"                   – the live plans & pricing page (public/legacy/hrone-pricing)
+   "/state-of-hr-tech"          – State of HR Tech India 2027 research page (site chrome, cover hero)
+   "/state-of-hr-tech/ocm-score" – its OCM Score self-assessment
    "/original"  or "/#original"  – the earlier proportions, kept for comparison
 
    The paths only resolve on a host that falls back to index.html for unknown
@@ -90,6 +94,9 @@ const variants: Record<string, React.ComponentType> = {
   'one-ai': OneAi,
   /* hrone.cloud/plans-pricing, saved copy with trackers stripped — the base to redesign */
   pricing: Pricing,
+  /* research report and its self-assessment: the handoff in "State of HR Tech/", via build.mjs */
+  'state-of-hr-tech': StateOfHrTech,
+  'state-of-hr-tech/ocm-score': OcmScore,
 }
 
 const route = (window.location.pathname.replace(/^\/|\/$/g, '') ||
