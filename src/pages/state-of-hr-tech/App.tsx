@@ -210,10 +210,6 @@ function Hero() {
                 Get your OCM Score
               </a>
             </div>
-            {/* proof at the point of decision: cost, contents, source */}
-            <p className="sohrt-hero-in mt-4 text-[13.5px] text-[var(--muted)] [text-wrap:pretty]" style={{ ["--d" as string]: ".3s" }}>
-              Free report. 24 exhibits from a survey of 389 HR leaders.
-            </p>
           </div>
 
           <div className="sohrt-hero-in" style={{ ["--d" as string]: ".2s" }}>
