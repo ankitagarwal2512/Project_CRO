@@ -431,3 +431,40 @@ footer{background:var(--ink);padding:clamp(56px,7vw,96px) 0 22px;color:rgba(244,
   .hero h1 .ln > span{transform:none}
   .hero h1 .hl{-webkit-text-fill-color:var(--lime);background:none}
 }
+
+/* Agenda (copied from the Bengaluru page; replace the sessions when the Delhi agenda is final) */
+/* Agenda */
+.agenda-grid{display:grid;grid-template-columns:.55fr 1.45fr;gap:clamp(40px,6vw,96px);align-items:start}
+.agenda-side{position:sticky;top:116px}
+.agenda-side .when{margin:22px 0 30px;font-family:var(--display);font-size:20px;font-weight:500;color:var(--muted-dark)}
+.runlist{list-style:none;border-top:1px solid var(--line-dark)}
+.runlist li{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:26px 0;border-bottom:1px solid var(--line-dark);position:relative}
+.runlist .t{font-family:var(--display);font-size:17px;font-weight:500;color:var(--lime);padding-top:5px}
+.runlist h3{font-family:var(--display);font-size:clamp(22px,2.1vw,30px);line-height:1.15;font-weight:600;letter-spacing:-.015em}
+.runlist p{margin-top:6px;color:var(--muted-dark);font-size:16px}
+.runlist .feat{background:linear-gradient(90deg,rgba(200,243,106,.12),transparent 75%);margin:0 -20px;padding-left:20px;padding-right:20px;border-radius:6px;border-left:3px solid var(--lime)}
+.ag-th{position:absolute;right:0;top:0;bottom:0;width:150px;border-radius:0;overflow:hidden;background:var(--ink-2);opacity:0;pointer-events:none;transform:translateX(14px);transition:opacity .35s ease,transform .5s cubic-bezier(.19,1,.22,1);box-shadow:none}
+.ag-th img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.1);transition:transform .7s cubic-bezier(.19,1,.22,1)}
+.runlist li:hover .ag-th{opacity:1;transform:none}
+.runlist .feat .ag-th{right:20px}
+@media (hover:hover) and (min-width:721px){
+.runlist li[data-img] > div{padding-right:168px}
+}
+.runlist li:hover .ag-th img{transform:none}
+.ag-dummy{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--lime);font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:linear-gradient(135deg,#02563D,#072A1D);outline:1.5px dashed rgba(200,243,106,.4);outline-offset:-8px}
+@media (hover:none){
+.ag-th{display:none}
+}
+.runlist .feat p{color:var(--cream);font-weight:500}
+.runlist li.rv{transform:translateX(-18px)}
+.runlist li.rv.in{transform:none}
+@media (max-width:1080px){
+.agenda-grid,.faq-grid{grid-template-columns:1fr}
+.agenda-side,.faq-side{position:static}
+}
+@media (max-width:720px){
+.runlist li{grid-template-columns:1fr;gap:4px;padding:20px 0}
+.ag-th{display:none}
+.runlist .t{padding-top:0}
+.runlist .feat{margin:0 -14px;padding-left:14px;padding-right:14px}
+}
