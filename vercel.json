@@ -17,6 +17,7 @@
     { "source": "/one-ai", "destination": "/index.html" },
     { "source": "/pricing", "destination": "/index.html" },
     { "source": "/state-of-hr-tech", "destination": "/index.html" },
-    { "source": "/state-of-hr-tech/ocm-score", "destination": "/index.html" }
+    { "source": "/state-of-hr-tech/ocm-score", "destination": "/index.html" },
+    { "source": "/popup", "destination": "/index.html" }
   ]
 }

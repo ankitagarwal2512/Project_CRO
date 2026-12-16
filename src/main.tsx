@@ -18,6 +18,7 @@ const OneAi = lazy(() => import('./pages/one-ai/AppStage'))
 const Pricing = lazy(() => import('./pages/pricing/App'))
 const StateOfHrTech = lazy(() => import('./pages/state-of-hr-tech/App'))
 const OcmScore = lazy(() => import('./pages/state-of-hr-tech/OcmScore'))
+const Popup = lazy(() => import('./pages/website/popup/App'))
 
 /* Each entry under src/variants/ is a FULL, independent copy of the page — its own
    App, Chrome, ProductShowcase and Trust — so edits to one variation cannot leak into
@@ -57,6 +58,7 @@ const OcmScore = lazy(() => import('./pages/state-of-hr-tech/OcmScore'))
    "/pricing"                   – the live plans & pricing page (public/legacy/hrone-pricing)
    "/state-of-hr-tech"          – State of HR Tech India 2027 research page (site chrome, cover hero)
    "/state-of-hr-tech/ocm-score" – its OCM Score self-assessment
+   "/popup"                     – "Try HROne For Free!" demo popup (option A, customer stories) over the home page
    "/original"  or "/#original"  – the earlier proportions, kept for comparison
 
    The paths only resolve on a host that falls back to index.html for unknown
@@ -97,6 +99,8 @@ const variants: Record<string, React.ComponentType> = {
   /* research report and its self-assessment: the handoff in "State of HR Tech/", via build.mjs */
   'state-of-hr-tech': StateOfHrTech,
   'state-of-hr-tech/ocm-score': OcmScore,
+  /* hrone.cloud demo popup redesign: the deployed site shows option A only */
+  popup: Popup,
 }
 
 const route = (window.location.pathname.replace(/^\/|\/$/g, '') ||
