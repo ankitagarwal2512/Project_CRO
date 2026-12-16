@@ -59,6 +59,7 @@ const Popup = lazy(() => import('./pages/website/popup/App'))
    "/state-of-hr-tech"          – State of HR Tech India 2027 research page (site chrome, cover hero)
    "/state-of-hr-tech/ocm-score" – its OCM Score self-assessment
    "/popup"                     – "Try HROne For Free!" demo popup (option A, customer stories) over the home page
+   "/popup-options"             – the same popup with every option (A–E) and the option switcher, for review
    "/original"  or "/#original"  – the earlier proportions, kept for comparison
 
    The paths only resolve on a host that falls back to index.html for unknown
@@ -101,6 +102,7 @@ const variants: Record<string, React.ComponentType> = {
   'state-of-hr-tech/ocm-score': OcmScore,
   /* hrone.cloud demo popup redesign: the deployed site shows option A only */
   popup: Popup,
+  'popup-options': Popup,
 }
 
 const route = (window.location.pathname.replace(/^\/|\/$/g, '') ||

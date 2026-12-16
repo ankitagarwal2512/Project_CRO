@@ -74,8 +74,10 @@ const VARIANTS: { id: Variant; key: string; label: string; kind: "Popup" | "Page
 /* a completed form goes to the live site's thank-you page, as the live popup does */
 const THANK_YOU = "https://hrone.cloud/thankyou/";
 
-/* production builds (the Vercel deploy) show only option A, with no option switcher */
-const LIVE_ONLY_A = import.meta.env.PROD;
+/* on the deployed site, /popup shows only option A with no option switcher;
+   /popup-options shows every option with the switcher, for review */
+const LIVE_ONLY_A =
+  import.meta.env.PROD && !window.location.pathname.replace(/\/$/, "").endsWith("/popup-options");
 
 const SIZES = ["1-50", "51-100", "101-200", "201-500", "501-1000", "1000+"];
 
