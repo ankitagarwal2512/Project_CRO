@@ -13,6 +13,7 @@ const V4 = lazy(() => import('./variants/v4/App'))
 const V5 = lazy(() => import('./variants/v5/App'))
 const V6 = lazy(() => import('./variants/v6/App'))
 const V7 = lazy(() => import('./variants/v7/App'))
+const Home = lazy(() => import('./pages/website/home/variants/home/App'))
 const SalaryCalculator = lazy(() => import('./pages/salary-calculator/App'))
 const OneAi = lazy(() => import('./pages/one-ai/AppStage'))
 const Pricing = lazy(() => import('./pages/pricing/App'))
@@ -44,6 +45,7 @@ const Popup = lazy(() => import('./pages/website/popup/App'))
    "/option-c" or "/#option-c"   – v6, the further-developed build (see the swap note
                                    below the map)
    "/option-d" or "/#option-d"   – v7, a replica of option-c (v6) to be edited away from it
+   "/home"      or "/#home"      – a replica of option-d (v7), its own copy under pages/website/home/variants/home
    "/v1"        or "/#v1"        – the same page as "/", on its own path
    "/current"   or "/#current"   – the design "/" served before v1 was promoted,
                                    kept reachable for comparison
@@ -84,6 +86,8 @@ const variants: Record<string, React.ComponentType> = {
   /* 2026-10-14: option-d now points at v7, a fresh copy of v6 to diverge from option-c.
      v5 (its previous target) is still reachable at /v5. */
   'option-d': V7,
+  /* 2026-12-16: a full copy of option-d (v7), to be edited on its own */
+  home: Home,
   v1: V1,
   v2: V2,
   v3: V3,
