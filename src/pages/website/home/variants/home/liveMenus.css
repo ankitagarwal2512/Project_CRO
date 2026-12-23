@@ -1640,11 +1640,6 @@
     text-transform: uppercase;
     margin-bottom: 20px
 }
-/* labels that sit inside a column (Mobile App, Our Clients, Policy…) get room above */
-.hrone-2026 .link-group + .link-group .col-title,
-.hrone-2026 .tools-col .link-group + .link-group .col-title {
-    margin-top: 8px
-}
 
 /* headline text: card titles and the featured article keep their size, in the text colour */
 .hrone-2026 .card-title .hrone-h3,
@@ -1761,6 +1756,82 @@
 }
 .hrone-2026 .ai-link:hover .hn-ico::before {
     background: var(--m-green)
+}
+
+/* ── grouping by spacing ────────────────────────────────────────────────────
+   Placement is the live menus' own; only spacing changes, using proximity: a label sits
+   close to the links it names, links in a group sit at one even rhythm, and groups sit
+   clearly further apart than anything inside them. On the live menus these distances
+   were close to each other (label 36px above its links, groups 20px apart), so a label
+   could read as belonging to the group above it.
+
+   label → its links   16px
+   link → link         14px (icon rows) · 12px (text rows, which can wrap)
+   group → group       36px
+   column → column     32px gutter either side of the divider */
+
+.hrone-2026 .hrone-mega-menu .col-title {
+    margin-bottom: 16px
+}
+
+/* HR Software and AI icon rows */
+.hrone-2026 .mega-menu-grid .modules-grid {
+    row-gap: 14px
+}
+.hrone-2026 .mega-menu-grid .vertical-links {
+    gap: 14px
+}
+/* Marketplace / Mobile App / Our Clients: three one-link groups, each label owning its link */
+.hrone-2026 .mega-menu-grid .link-group {
+    margin: 0 0 36px
+}
+.hrone-2026 .mega-menu-grid .link-group:last-child {
+    margin-bottom: 0
+}
+.hrone-2026 .col-links.marketplace {
+    justify-content: flex-start
+}
+/* promo column: picture and its button read as one unit */
+.hrone-2026 .mega-menu-grid .btn-main {
+    margin-top: 20px
+}
+
+/* Tools: text rows. Wrapped names get a tighter line-height, so a two-line name reads as
+   one item and the 12px gap still clearly separates items */
+.hrone-2026 .tools-menu-grid .tool-link {
+    margin-bottom: 12px;
+    line-height: 1.4
+}
+.hrone-2026 .tools-col .link-group {
+    margin-bottom: 36px
+}
+.hrone-2026 .tools-col .link-group:last-child {
+    margin-bottom: 0
+}
+.hrone-2026 .tools-card .btn-main {
+    margin-top: 20px
+}
+
+@media (min-width: 1200px) {
+    .hrone-2026 .mega-menu-grid {
+        column-gap: 32px
+    }
+    .hrone-2026 .mega-menu-grid .mega-col {
+        padding-right: 32px
+    }
+    .hrone-2026 .tools-menu-grid {
+        column-gap: 32px
+    }
+    .hrone-2026 .tools-menu-grid .tools-col {
+        padding-right: 32px
+    }
+    .hrone-2026 .tools-menu-grid .tools-col:last-child,
+    .hrone-2026 .mega-menu-grid .mega-col:last-child {
+        padding-right: 0
+    }
+    .hrone-2026 .tools-menu-grid .tool-link {
+        line-height: 1.4
+    }
 }
 
 @media (min-width: 992px) and (max-width: 1199px) {
