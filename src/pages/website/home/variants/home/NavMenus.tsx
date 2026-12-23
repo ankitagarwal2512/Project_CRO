@@ -3,8 +3,6 @@ import iconCore from "@/imports/v1/nav/core.svg";
 import iconRecruitment from "@/imports/v1/nav/recruitment.svg";
 import iconWorkforce from "@/imports/v1/nav/workforce.svg";
 import iconAttendance from "@/imports/v1/nav/timeoffice.svg";
-import iconPayroll from "@/imports/v1/nav/payroll.svg";
-import iconExpense from "@/imports/v1/nav/expense.svg";
 import iconPerformance from "@/imports/v1/nav/performance.svg";
 import iconEngage from "@/imports/v1/nav/engage.svg";
 import iconAsset from "@/imports/v1/nav/projects.svg";
@@ -36,8 +34,11 @@ const ICONS: Record<string, string> = {
   Recruitment: iconRecruitment,
   Workforce: iconWorkforce,
   Attendance: iconAttendance,
-  Payroll: iconPayroll,
-  Expense: iconExpense,
+  /* rupee, not the product set's dollar: Indian payroll */
+  Payroll: line('<path d="M6 3h12"/><path d="M6 8h12"/><path d="m6 13 8.5 8"/><path d="M6 13h3"/><path d="M9 13c6.667 0 6.667-10 0-10"/>'),
+  Expense: line(
+    '<path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 7h8"/><path d="M12 17.5 8 15h1a4 4 0 0 0 0-8"/><path d="M8 11h8"/>',
+  ),
   Performance: iconPerformance,
   Engagement: iconEngage,
   Asset: iconAsset,
