@@ -1,0 +1,1782 @@
+/* The live hrone.cloud header stylesheet (assets/css/header-2026.css, fetched 2026-12-23),
+   unchanged. Every rule is scoped under .hrone-2026, which only the mega-menu wrapper in
+   NavMenus.tsx carries; the icon tiles that replace the live icons are at the end. */
+.hrone-2026 *,
+.hrone-2026 :before,
+.hrone-2026 :after {
+    --tw-translate-x: 0;
+    --tw-translate-y: 0;
+    --tw-translate-z: 0;
+    --tw-rotate-x: initial;
+    --tw-rotate-y: initial;
+    --tw-rotate-z: initial;
+    --tw-skew-x: initial;
+    --tw-skew-y: initial;
+    --tw-border-style: solid;
+    --tw-leading: initial;
+    --tw-font-weight: initial;
+    --tw-tracking: initial;
+    --tw-ordinal: initial;
+    --tw-slashed-zero: initial;
+    --tw-numeric-figure: initial;
+    --tw-numeric-spacing: initial;
+    --tw-numeric-fraction: initial;
+    --tw-shadow: 0 0 #0000;
+    --tw-shadow-color: initial;
+    --tw-shadow-alpha: 100%;
+    --tw-inset-shadow: 0 0 #0000;
+    --tw-inset-shadow-color: initial;
+    --tw-inset-shadow-alpha: 100%;
+    --tw-ring-color: initial;
+    --tw-ring-shadow: 0 0 #0000;
+    --tw-inset-ring-color: initial;
+    --tw-inset-ring-shadow: 0 0 #0000;
+    --tw-ring-inset: initial;
+    --tw-ring-offset-width: 0px;
+    --tw-ring-offset-color: #fff;
+    --tw-ring-offset-shadow: 0 0 #0000;
+    --tw-blur: initial;
+    --tw-brightness: initial;
+    --tw-contrast: initial;
+    --tw-grayscale: initial;
+    --tw-hue-rotate: initial;
+    --tw-invert: initial;
+    --tw-opacity: initial;
+    --tw-saturate: initial;
+    --tw-sepia: initial;
+    --tw-drop-shadow: initial;
+    --tw-drop-shadow-color: initial;
+    --tw-drop-shadow-alpha: 100%;
+    --tw-drop-shadow-size: initial;
+    --tw-backdrop-blur: initial;
+    --tw-backdrop-brightness: initial;
+    --tw-backdrop-contrast: initial;
+    --tw-backdrop-grayscale: initial;
+    --tw-backdrop-hue-rotate: initial;
+    --tw-backdrop-invert: initial;
+    --tw-backdrop-opacity: initial;
+    --tw-backdrop-saturate: initial;
+    --tw-backdrop-sepia: initial;
+    --tw-duration: initial;
+    --tw-ease: initial
+}
+.hrone-2026 {
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji",
+        "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+        "Liberation Mono", "Courier New", monospace;
+    --color-white: #fff;
+    --spacing: 0.25rem;
+    --text-sm: 0.875rem;
+    --text-sm--line-height: calc(1.25 / 0.875);
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --leading-tight: 1.25;
+    --radius-md: 0.375rem;
+    --radius-lg: 0.5rem;
+    --radius-xl: 0.75rem;
+    --radius-2xl: 1rem;
+    --ease-out: cubic-bezier(0, 0, 0.2, 1);
+    --blur-sm: 8px;
+    --blur-2xl: 40px;
+    --default-transition-duration: 0.15s;
+    --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    --default-font-family: var(--font-sans);
+    --default-mono-font-family: var(--font-mono)
+}
+.hrone-2026 * {
+
+    border: 0 solid;
+    margin: 0;
+    padding: 0
+}
+.hrone-2026 {
+    -webkit-text-size-adjust: 100%;
+    tab-size: 4;
+    line-height: 1.5;
+    font-family: var(--default-font-family,
+            -apple-system,
+            BlinkMacSystemFont,
+            "Segoe UI",
+            Roboto,
+            "Helvetica Neue",
+            "Noto Sans",
+            Arial,
+            sans-serif,
+            "Apple Color Emoji",
+            "Segoe UI Emoji",
+            "Segoe UI Symbol",
+            "Noto Color Emoji"
+        );
+    font-feature-settings: var(--default-font-feature-settings, normal);
+    font-variation-settings: var(--default-font-variation-settings, normal);
+    -webkit-tap-highlight-color: transparent
+}
+.hrone-2026 .hrone-h3,
+.hrone-2026 .hrone-h4,
+.hrone-2026 .hrone-h5 {
+    font-size: inherit
+}
+.hrone-2026 a {
+    color: inherit;
+    -webkit-text-decoration: inherit;
+    text-decoration: inherit
+}
+.hrone-2026 strong {
+    font-weight: bolder
+}
+.hrone-2026 ul {
+    list-style: none
+}
+.hrone-2026 img,
+.hrone-2026 svg {
+    display: block
+}
+.hrone-2026 img {
+    max-width: 100%;
+    height: auto
+}
+.hrone-2026 button,
+.hrone-2026 input {
+    font: inherit;
+    font-feature-settings: inherit;
+    font-variation-settings: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    opacity: 1;
+    background-color: #0000;
+    border-radius: 0
+}
+.hrone-2026 button,
+.hrone-2026 input:where([type="button"], [type="reset"], [type="submit"]) {
+    appearance: button
+}
+.hrone-2026 [hidden]:where(:not([hidden="until-found"])) {
+    display: none !important
+}
+.hrone-2026 .sticky {
+    position: sticky
+}
+
+.hrone-2026 .mt-0\.5 {
+    margin-top: calc(var(--spacing) * 0.5)
+}
+.hrone-2026 {
+    min-height: 100%
+}
+.hrone-2026 .opacity-60 {
+    opacity: 0.6
+}
+.hrone-2026 {
+    --cream: #fffaf0;
+    --cream-2: #f4ecdb;
+    --panel: #fff;
+    --ink: #16201a;
+    --muted: #6c6d62;
+    --green: #0e5a38;
+    --green-deep: #0b4a2e;
+    --green-soft: #e5f0e8;
+    --green-line: #cfe2d4;
+    --app-shell: #01241a;
+    --app-brand: #02563d;
+    --coral: #e9614a;
+    --coral-hover: #d9553e;
+    --border: #1428191a;
+    --font-display: "Clash Grotesk";
+    --font-body: "Public Sans";
+    --font-mono: "JetBrains Mono", ui-monospace, monospace
+}
+.hrone-2026 {
+    min-height: 100%
+}
+.hrone-2026 {
+
+    color: var(--ink);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip
+}
+.hrone-2026 ::selection {
+    background: var(--coral);
+    color: #fff
+}
+.hrone-2026 * {
+    scrollbar-width: thin;
+    scrollbar-color: transparent transparent
+}
+@media (prefers-reduced-motion: reduce) {
+    .hrone-2026 {
+        scroll-behavior: auto !important
+    }
+}
+
+.hrone-2026 {
+    --white: #fff;
+
+    --hrone-text-color: #16201a;
+    --hrone-accent: #e56046;
+    --hrone-green-light: #02563d;
+    --hrone-font: "Public Sans", sans-serif
+}
+.hrone-2026 .hrone-cloud-header {
+    font-family: var(--hrone-font);
+    position: relative;
+    z-index: 99999
+}
+.hrone-2026 .hrone-cloud-header a {
+    text-decoration: none
+}
+.hrone-2026 .hrone-cloud-header img {
+    max-width: 100%
+}
+.hrone-2026 .container_cus {
+    max-width: 1200px;
+    margin: 0 auto;
+    box-sizing: border-box
+}
+.hrone-2026 .display_flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+.hrone-2026 .hrone-trial-btn,
+.hrone-2026 .btn-main {
+    border-radius: 3px;
+    background: var(--hrone-accent);
+    padding: 8px 20px;
+    display: inline-block;
+    color: var(--white);
+    text-align: center;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    transition: 0.3s ease-in-out
+}
+.hrone-2026 .hrone-trial-btn:hover,
+.hrone-2026 .btn-main:hover {
+    background: #cc523c
+}
+
+.hrone-2026 .hrone-topbar {
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 8px 0px
+}
+.hrone-2026 .hrone-top-left {
+    width: 60%;
+    min-width: 0;
+    overflow: hidden
+}
+.hrone-2026 .hrone-top-left .slick-list,
+.hrone-2026 .hrone-top-left .slick-track {
+    height: auto !important
+}
+.hrone-2026 .hrone-top-slide {
+    display: flex !important;
+    align-items: center;
+    gap: 15px
+}
+.hrone-2026 .hrone-pricing-link {
+    gap: 10px
+}
+.hrone-2026 .hrone-pricing-link strong {
+    color: var(--hrone-green-light);
+    font-size: 18px;
+    font-weight: 500;
+    line-height: normal
+}
+.hrone-2026 .hrone-divider {
+    width: 1px;
+    height: 18px;
+    background-color: #02563d73
+}
+.hrone-2026 .hrone-pricing-text {
+    color: #6c6d62;
+    font-size: 16px;
+    line-height: 1.4;
+    transition: 0.3s ease-in-out
+}
+.hrone-2026 .hrone-pricing-text:hover,
+.hrone-2026 .hrone-pricing-text:hover strong {
+    color: var(--hrone-green-light)
+}
+.hrone-2026 .hrone-pricing-text strong {
+    color: var(--hrone-text-color);
+    font-weight: 600
+}
+.hrone-2026 .hrone-top-right {
+    display: flex;
+    align-items: center;
+    gap: 32px
+}
+.hrone-2026 .hrone-login {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--hrone-text-color);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1
+}
+
+.hrone-2026 .hrone-navbar {
+    background-color: #fffaf0;
+    padding: 16px 0px;
+    border-top: 1px solid #1428191a;
+    border-bottom: 1px solid #1428191a;
+    position: relative;
+    transition: all 0.3s ease
+}
+.hrone-2026 .hrone-navbar.sticky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999
+}
+.hrone-2026 .hrone-navigation {
+    gap: 30px
+}
+.hrone-2026 .hrone-nav-link {
+    gap: 8px;
+    color: var(--hrone-text-color);
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.2;
+    transition: color 0.2s ease
+}
+.hrone-2026 .hrone-nav-link:hover {
+    color: var(--hrone-green-light)
+}
+.hrone-2026 .hrone-chevron {
+    display: inline-flex;
+    transition: transform 0.2s ease
+}
+.hrone-2026 .hrone-search {
+    line-height: 0px;
+    transition: 0.3s ease-in-out
+}
+.hrone-2026 .hrone-search:hover {
+    transform: scale(1.05)
+}
+.hrone-2026 .hrone-hamburger {
+    display: none;
+    width: 32px;
+    height: 32px
+}
+
+.hrone-2026 .hrone-mega-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #fffaf0;
+    color: #ffffff;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: opacity 0.25s ease,
+        transform 0.25s ease,
+        visibility 0.25s;
+    z-index: 999;
+    padding: 30px 0 0 0
+}
+.hrone-2026 .hrone-nav-item.is-open .hrone-mega-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0)
+}
+.hrone-2026 .hrone-nav-item.is-open .hrone-chevron {
+    transform: rotate(180deg)
+}
+.hrone-2026 .mega-menu-grid {
+    display: grid;
+    grid-template-columns: 2fr 1.5fr 1fr 1fr;
+    gap: 30px;
+    padding-bottom: 30px
+}
+.hrone-2026 .mega-col {
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    padding-right: 20px
+}
+.hrone-2026 .mega-col:last-child {
+    border-right: none;
+    padding-right: 0
+}
+.hrone-2026 .col-title {
+    color: var(--hrone-green-light);
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 36px
+}
+.hrone-2026 .col-links.marketplace {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between
+}
+.hrone-2026 .menu-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--hrone-green-light);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 6px 0;
+    transition: color 0.2s ease
+}
+.hrone-2026 .menu-item:hover {
+    font-weight: 600
+}
+.hrone-2026 .menu-item:hover span {
+    font-weight: 600
+}
+.hrone-2026 .menu-item img {
+    width: 30px;
+    height: 30px
+}
+.hrone-2026 .modules-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 20px
+}
+.hrone-2026 .vertical-links {
+    display: flex;
+    flex-direction: column;
+    gap: 6px
+}
+.hrone-2026 .link-group {
+    margin-bottom: 20px
+}
+.hrone-2026 .feature-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px
+}
+.hrone-2026 .mega-menu-grid .btn-main {
+    width: stretch;
+    font-weight: 500;
+    padding: 12px 24px;
+    margin-top: 32px
+}
+.hrone-2026 .mega_menu-logo {
+    background: var(--hrone-green-light);
+    margin-top: 32px
+}
+.hrone-2026 .mega-menu-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 16px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+.hrone-2026 .mega-menu-footer .footer-label {
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 24px
+}
+.hrone-2026 .mega-menu-footer .footer-logos {
+    display: flex;
+    gap: 42px;
+    align-items: center
+}
+.hrone-2026 .mega_menu-logo .btn-outline-small {
+    background: #ffffff;
+    color: #0b3c2d;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 500;
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    padding: 8px 20px;
+    text-decoration: none
+}
+.hrone-2026 .mega_menu-logo .btn-outline-small:hover {
+    background: #ffffffb3
+}
+
+.hrone-2026 .ai-menu-grid {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    gap: 120px;
+    padding: 0px 32px
+}
+.hrone-2026 .ai-menu-grid .divider {
+    background: #02563d24;
+    width: 1px
+}
+.hrone-2026 .ai-col {
+    display: flex;
+    flex-direction: column;
+    gap: 24px
+}
+.hrone-2026 .ai-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px 24px 0;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08)
+}
+.hrone-2026 .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px
+}
+.hrone-2026 .card-title {
+    display: flex;
+    align-items: center;
+    gap: 12px
+}
+.hrone-2026 .card-title .hrone-h3 {
+    color: var(--hrone-text-color);
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0
+}
+.hrone-2026 .card-title span {
+    color: #666666;
+    font-size: 14px;
+    font-weight: 400
+}
+.hrone-2026 .card-preview img {
+    display: block;
+    margin: auto
+}
+.hrone-2026 .ai-links-vertical {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 0px 15px
+}
+.hrone-2026 .ai-link {
+    color: var(--hrone-green-light);
+    font-size: 18px;
+    font-weight: 500;
+    transition: opacity 0.2s ease
+}
+.hrone-2026 .ai-link:hover {
+    font-weight: 600
+}
+.hrone-2026 .ai-links-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px 24px;
+    padding: 0px 15px
+}
+.hrone-2026 .ai-links-grid .menu-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--hrone-green-light);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    transition: 0.3s ease-in-out
+}
+.hrone-2026 .ai-links-grid .menu-item:hover {
+    font-weight: 600
+}
+.hrone-2026 .ai-links-grid .menu-item img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+    background: #f8e7e2;
+    padding: 6px;
+    border-radius: 6px
+}
+
+.hrone-2026 .tools-menu-grid {
+    display: grid;
+    grid-template-columns: 2.2fr 1.2fr 1.3fr 1.3fr;
+    gap: 24px
+}
+.hrone-2026 .tools-menu-grid .tools-col {
+    border-right: 1px solid #1e560240;
+    padding-right: 20px
+}
+.hrone-2026 .tools-menu-grid .tools-col:last-child {
+    border-right: none;
+    padding-right: 0
+}
+.hrone-2026 .tools-menu-grid .tool-link {
+    display: block;
+    color: var(--hrone-green-light);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    line-height: 1.3;
+    transition: opacity 0.2s ease
+}
+.hrone-2026 .tools-menu-grid .tool-link:hover {
+    font-weight: 600
+}
+.hrone-2026 .letter-links-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 20px
+}
+.hrone-2026 .tools-col .link-group {
+    margin-bottom: 40px
+}
+.hrone-2026 .tools-col .link-group:last-child {
+    margin-bottom: 0
+}
+.hrone-2026 .tools-card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px
+}
+.hrone-2026 .tools-card .preview-box img {
+    width: 100%;
+    display: block;
+    object-fit: cover
+}
+
+.hrone-2026 .mega-resources {
+    background-color: #fffaf0;
+    color: var(--hrone-green-light)
+}
+.hrone-2026 .mega-resources .mega_menu-logo {
+    margin-top: 0px
+}
+.hrone-2026 .resources-layout {
+    display: flex;
+    gap: 55px
+}
+.hrone-2026 .resources-sidebar {
+    background-color: #ffffff;
+    border-right: 1px solid #e2ebd8;
+    width: calc(16% - 24px);
+    padding: 25px 0px 20px;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+    height: stretch
+}
+.hrone-2026 .resources-sidebar::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: calc(-100vw + 100%);
+    width: 100vw;
+    height: 100%;
+    background: #fff;
+    z-index: -1
+}
+.hrone-2026 .resources-sidebar .tab-item {
+    position: relative;
+    transition: all 0.25s ease;
+    padding-left: 100vw;
+    margin-left: -100vw
+}
+.hrone-2026 .resources-sidebar .tab-item a {
+    display: flex;
+    align-items: center;
+    color: var(--hrone-green-light);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    padding: 12px 0px;
+    gap: 5px
+}
+.hrone-2026 .resources-sidebar .tab-item.active {
+    background-color: #e5f4ea;
+    color: #0b3c2d
+}
+.hrone-2026 .resources-sidebar .tab-item.active a {
+    font-weight: 600
+}
+.hrone-2026 .resources-sidebar .tab-item svg {
+    display: none !important
+}
+.hrone-2026 .resources-sidebar .tab-item.active svg {
+    display: block !important
+}
+.hrone-2026 .resources-content {
+    width: calc(84% - 24px);
+    flex: 1;
+    padding: 40px 0;
+    position: relative;
+    overflow-y: auto
+}
+.hrone-2026 .resources-sidebar .col-title {
+    margin-bottom: 25px
+}
+.hrone-2026 .resources-layout .tab-panel {
+    display: none
+}
+.hrone-2026 .resources-layout .tab-panel.active {
+    display: block
+}
+.hrone-2026 .resources-layout .panel-grid {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 40px
+}
+.hrone-2026 .resources-layout .featured-title {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #0b3c2d;
+    margin: 24px 0 18px
+}
+.hrone-2026 .resources-layout .featured-desc {
+    color: #272727;
+    font-size: 14px;
+    line-height: 1.3;
+    font-style: normal;
+    font-weight: 400
+}
+.hrone-2026 .resources-layout .hrcommune-tab .featured-title,
+.hrone-2026 .resources-layout .propel-tab .featured-title {
+    font-size: 16px;
+    line-height: 24px;
+    margin: 10px 0px
+}
+.hrone-2026 .resources-layout .hrcommune-tab .featured-desc,
+.hrone-2026 .resources-layout .propel-tab .featured-desc {
+    font-size: 14px;
+    line-height: 22px;
+    margin-bottom: 10px
+}
+.hrone-2026 .resources-layout .hrcommune-tab .featured-col,
+.hrone-2026 .resources-layout .propel-tab .featured-col {
+    display: flex;
+    flex-direction: column;
+    gap: 20px
+}
+.hrone-2026 .resources-layout .hrcommune-tab .featured-col .btn-main,
+.hrone-2026 .resources-layout .propel-tab .btn-main {
+    border: 1px solid red;
+    display: block;
+    padding: 12px 24px;
+    font-size: 16px
+}
+.hrone-2026 .resources-layout .hrcommune-tab .blog-links-grid,
+.hrone-2026 .resources-layout .propel-tab .blog-links-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 0px
+}
+.hrone-2026 .resources-layout .propel-tab .cmn-sub {
+    font-size: 30px;
+    line-height: 40px;
+    font-weight: 600
+}
+.hrone-2026 .resources-layout .links-col {
+    border-left: 1px solid #e2ebd8;
+    padding-left: 24px;
+    margin-top: 38px
+}
+.hrone-2026 .blog-links-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0px 20px
+}
+.hrone-2026 .header-blog-card {
+    display: block;
+    padding: 16px;
+    color: #272727;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.4;
+    transition: background-color 0.2s ease
+}
+.hrone-2026 .header-blog-card:hover {
+    color: #02563d;
+    font-weight: 600;
+    background: #e8f7f1;
+    border: 1px solid #dce6e1;
+    border-radius: 8px
+}
+.hrone-2026 .menu-back-mob {
+    display: none
+}
+.hrone-2026 .hrone-mobile-resources,
+.hrone-2026 .ham-search .hrone-search {
+    display: none
+}
+.hrone-2026 .header-search-icon svg {
+    color: color-mix(in oklab, #16201a 70%, transparent)
+}
+.hrone-2026 .header-search-icon {
+    margin-left: 0px
+}
+
+@media (max-width: 991px) {
+
+    .hrone-2026 .hrone-topbar,
+    .hrone-2026 .hrone-search {
+        display: none
+    }
+    .hrone-2026 .hrone-navbar {
+        padding: 12px 0px
+    }
+    .hrone-2026 .hrone-hamburger {
+        display: block
+    }
+    .hrone-2026 .hrone-hamburger img {
+        filter: brightness(0)
+    }
+    .hrone-2026 .hrone-hamburger.active .hamburger-plus,
+    .hrone-2026 .hrone-hamburger .hamburger-cross {
+        display: none !important
+    }
+    .hrone-2026 .hrone-hamburger.active .hamburger-cross {
+        display: block !important
+    }
+    .hrone-2026 .hrone-navigation {
+        display: none;
+        position: absolute;
+        top: 44px;
+        left: 0;
+        right: 0;
+        padding: 15px 32px;
+        background: #fffaf0;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        z-index: 99;
+        height: 100vh;
+        justify-content: start;
+        padding-top: 32px
+    }
+    .hrone-2026 .hrone-navigation.active {
+        display: flex
+    }
+    .hrone-2026 .hrone-nav-item {
+        width: 100%
+    }
+    .hrone-2026 .hrone-nav-link {
+        width: 100%;
+        padding: 14px 0;
+        justify-content: space-between;
+        border-bottom: 1px solid rgba(22, 32, 26, 0.1)
+    }
+    .hrone-2026 .hrone-logo img {
+        width: 120px;
+        height: 100%
+    }
+    .hrone-2026 .hrone-mega-menu {
+        padding-top: 0px
+    }
+    .hrone-2026 .mega-menu-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 32px
+    }
+    .hrone-2026 .mega-col.col-feature {
+        display: none
+    }
+    .hrone-2026 .col-title {
+        margin-bottom: 20px;
+        font-size: 18px
+    }
+    .hrone-2026 .mega_menu-logo {
+        display: none
+    }
+    .hrone-2026 .menu-item img {
+        width: 20px;
+        height: 20px
+    }
+    .hrone-2026 .modules-grid {
+        gap: 10px 20px;
+        grid-template-columns: 1fr
+    }
+    .hrone-2026 .menu-item {
+        font-size: 16px
+    }
+    .hrone-2026 .link-group {
+        margin-bottom: 28px
+    }
+    .hrone-2026 .col-links.marketplace .link-group:last-child {
+        margin-bottom: 0px
+    }
+    .hrone-2026 .ai-menu-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+        padding: 0px
+    }
+    .hrone-2026 .ai-card .card-preview img {
+        display: none
+    }
+    .hrone-2026 .card-title .hrone-h3 {
+        font-size: 20px
+    }
+    .hrone-2026 .card-header {
+        margin-bottom: 20px;
+        flex-wrap: wrap;
+        gap: 20px
+    }
+    .hrone-2026 .ai-link,
+    .hrone-2026 .ai-links-grid .menu-item {
+        font-size: 16px
+    }
+    .hrone-2026 .ai-card .btn-main {
+        display: block;
+        width: 100%;
+        padding: 10px
+    }
+    .hrone-2026 .ai-links-grid {
+        gap: 15px
+    }
+    .hrone-2026 .tools-col.col-feature {
+        display: none
+    }
+    .hrone-2026 .tools-menu-grid {
+        grid-template-columns: 1fr;
+        gap: 24px
+    }
+    .hrone-2026 .tools-col {
+        padding-right: 0px;
+        border: 0px
+    }
+    .hrone-2026 .letter-links-grid {
+        grid-template-columns: 1fr
+    }
+    .hrone-2026 .tools-menu-grid .tools-col {
+        border-right: 0px;
+        padding-right: 0px
+    }
+    .hrone-2026 .hrone-mobile-resources {
+        display: block;
+        width: 100%
+    }
+    .hrone-2026 .dektop-resources-layout {
+        display: none
+    }
+    .hrone-2026 .hrone-mobile-resources .has-content {
+        list-style: none
+    }
+    .hrone-2026 .hrone-mobile-resources .has-content.active {
+        background: #0c32271f;
+        padding: 16px;
+        box-sizing: border-box;
+        border-radius: 5px;
+        margin: 15px 0px
+    }
+    .hrone-2026 .hrone-mobile-resources .li-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 0;
+        cursor: pointer
+    }
+    .hrone-2026 .hrone-mobile-resources .li-head span {
+        font-size: 18px;
+        line-height: 1.3;
+        font-weight: 600;
+        color: var(--hrone-green-light)
+    }
+    .hrone-2026 .hrone-mobile-resources .li-head img {
+        width: 12px;
+        height: 12px;
+        transition: transform 0.3s ease;
+        filter: brightness(0)
+    }
+    .hrone-2026 .hrone-mobile-resources .has-content.active .li-head img {
+        transform: rotate(90deg)
+    }
+    .hrone-2026 .hrone-mobile-resources .content-item {
+        display: none;
+        padding: 0 0 16px
+    }
+    .hrone-2026 .hrone-mobile-resources .has-content.active .content-item {
+        display: block;
+        margin-top: 12px
+    }
+    .hrone-2026 .hrone-mobile-resources .hrresourec_dropdown_right_grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 12px
+    }
+    .hrone-2026 .hrone-mobile-resources .hrresourec_commune {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        height: auto
+    }
+    .hrone-2026 .hrone-mobile-resources .hrresourec_commune>div:first-child {
+        display: flex;
+        flex-direction: column;
+        gap: 28px
+    }
+    .hrone-2026 .hrone-mobile-resources .hrresourec_commune_grid {
+        display: block
+    }
+    .hrone-2026 .hrone-mobile-resources .hrresourec_commune_grid>img {
+        width: 160px;
+        height: auto;
+        margin-bottom: 12px
+    }
+    .hrone-2026 .hrone-mobile-resources .hrresourec_commune_grid .hrone-h4 {
+        margin: 0 0 8px;
+        font-size: 16px;
+        line-height: 1.4;
+        color: #16201a
+    }
+    .hrone-2026 .hrone-mobile-resources .hrresourec_commune_grid .hrone-h5 {
+        display: none
+    }
+    .hrone-2026 .hrone-mobile-resources .hrresourec_dropdown_right_grid .hrone-h4 a {
+        color: #232323 !important;
+        font-weight: 500 !important;
+        font-size: 14px !important;
+        display: block;
+        padding: 0px
+    }
+    .hrone-2026 .hrone-mobile-resources .hrresourec_commune_grid p {
+        margin: 0 0 12px;
+        font-size: 14px;
+        line-height: 1.2;
+        color: #232323
+    }
+    .hrone-2026 .hrone-mobile-resources .buttons {
+        margin-top: 10px
+    }
+    .hrone-2026 .hrone-mobile-resources .buttons a {
+        width: stretch
+    }
+    .hrone-2026 .hrone-mobile-resources .hrresourec_commune>div:last-child {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px
+    }
+    .hrone-2026 .hrone-nav-item .hrone-chevron svg {
+        width: 12px;
+        height: 12px;
+        transform: rotate(-90deg)
+    }
+    .hrone-2026 .ham-search .hrone-search {
+        display: block
+    }
+    .hrone-2026 .ham-search {
+        display: flex;
+        align-items: center;
+        gap: 16px
+    }
+    .hrone-2026 .ham-search svg {
+        width: 20px;
+        height: 20px
+    }
+    .hrone-2026 .menu-back-mob {
+        display: block
+    }
+    .hrone-2026 .hrone-navigation {
+        position: fixed;
+        top: 56px;
+        left: 0;
+        padding: 12px 32px;
+        height: 100vh;
+        overflow: hidden
+    }
+    .hrone-2026 .hrone-navigation .hrone-nav-item {
+        position: static
+    }
+    .hrone-2026 .hrone-mega-menu {
+        position: fixed;
+        top: 56px;
+        left: 0;
+        height: 100vh;
+        overflow-y: scroll;
+        transform: translateX(100%);
+        visibility: hidden;
+        opacity: 0;
+        transition: transform 0.35s ease,
+            opacity 0.35s ease,
+            visibility 0.35s ease;
+        z-index: 100
+    }
+    .hrone-2026 .hrone-nav-item.is-open .hrone-mega-menu {
+        transform: translateX(0);
+        visibility: visible;
+        opacity: 1;
+        padding-bottom: 60px
+    }
+    .hrone-2026 .hrone-submenu-back {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        color: var(--hrone-green-light);
+        font-size: 18px;
+        font-weight: 600;
+        cursor: pointer
+    }
+    .hrone-2026 .hrone-submenu-back span {
+        font-weight: 600;
+        line-height: 0px
+    }
+    .hrone-2026 .hrone-back-arrow {
+        line-height: 0
+    }
+    .hrone-2026 .hrone-back-arrow svg {
+        transform: rotate(90deg);
+        width: 15px;
+        height: 15px
+    }
+    .hrone-2026 .hrone-mega-menu>.container_cus {
+        padding-top: 20px !important;
+        padding-bottom: 20px !important
+    }
+    .hrone-2026 .mega_menu-logo {
+        display: none
+    }
+}
+
+.hrone-2026 {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%
+}
+.hrone-2026,
+.hrone-2026 .hrone-2026-main {
+    overflow-x: clip;
+    max-width: 100%
+}
+.hrone-2026 {
+    background: #fffaf0
+}
+
+@media (max-width: 1023px) {
+    .hrone-2026 .hrone-pricing-text {
+        font-size: 14px
+    }
+    .hrone-2026 .hrone-pricing-link strong {
+        font-size: 16px
+    }
+}
+
+@media (max-width: 767px) {
+    .hrone-2026 .hrone-logo img {
+        width: 146px;
+        height: auto
+    }
+    .hrone-2026 .hrone-trial-btn,
+    .hrone-2026 .btn-main {
+        padding: 10px 16px;
+        font-size: 14px
+    }
+}
+
+@media (max-width: 379px) {
+    .hrone-2026 .container_cus {
+        padding-left: 16px;
+        padding-right: 16px
+    }
+}
+
+.hrone-2026 .hrone-cloud-header {
+    box-sizing: border-box
+}
+.hrone-2026 .hrone-cloud-header * {
+    box-sizing: border-box
+}
+
+.hrone-2026 *,
+.hrone-2026 ::before,
+.hrone-2026 ::after {
+    --tw-translate-x: 0;
+    --tw-translate-y: 0
+}
+
+.hrone-2026 .hrone-top-left:not(.slick-initialized) .hrone-top-slide:not(:first-child) {
+    display: none !important;
+}
+
+.hrone-2026 .hrone-top-slide {
+    min-width: 0;
+}
+
+.hrone-2026 .hrone-top-slide .hrone-pricing-link {
+    flex-shrink: 0;
+}
+
+.hrone-2026 .hrone-top-slide .hrone-pricing-text {
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.hrone-2026 .hrone-search.header-search-icon {
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+    color: inherit;
+}
+
+@media (min-width: 992px) {
+    .hrone-2026 .mega-menu-grid {
+        grid-template-columns: 2.2fr 1.4fr 1fr 1fr;
+    }
+
+    .hrone-2026 .modules-grid {
+        grid-template-columns: auto auto;
+        grid-template-rows: repeat(7, auto);
+        grid-auto-flow: column;
+        justify-content: start;
+        column-gap: 32px;
+    }
+
+    .hrone-2026 .modules-grid .menu-item span {
+        white-space: nowrap;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+    .hrone-2026 .hrone-navigation {
+        gap: 18px;
+    }
+
+    .hrone-2026 .hrone-nav-link {
+        font-size: 16px;
+        white-space: nowrap;
+    }
+
+    .hrone-2026 .mega-menu-grid .menu-item {
+        font-size: 16px;
+    }
+
+    .hrone-2026 .mega-menu-grid .menu-item img {
+        width: 24px;
+        height: 24px;
+    }
+
+    .hrone-2026 .modules-grid {
+        column-gap: 20px;
+    }
+
+    .hrone-2026 .mega-menu-grid .col-links .menu-item span {
+        white-space: nowrap;
+    }
+}
+
+@media (min-width: 1200px) {
+    .hrone-2026 .hrone-mega-menu {
+        padding-top: 32px;
+    }
+
+    .hrone-2026 .hrone-mega-menu .col-title {
+        line-height: 24px;
+        margin-bottom: 36px;
+    }
+
+    .hrone-2026 .mega-menu-grid .menu-item {
+        padding: 0;
+        gap: 10px;
+    }
+
+    .hrone-2026 .mega-menu-grid .menu-item span {
+        line-height: normal;
+    }
+
+    .hrone-2026 .mega-menu-grid {
+        grid-template-columns: 458fr 274fr 210fr 184fr;
+        column-gap: 24px;
+        padding-bottom: 0;
+    }
+
+    .hrone-2026 .mega-menu-grid .mega-col {
+        padding-right: 26px;
+        padding-bottom: 16px;
+        border-right-color: rgba(2, 86, 61, 0.15);
+    }
+
+    .hrone-2026 .mega-menu-grid .mega-col:last-child {
+        padding-right: 0;
+    }
+
+    .hrone-2026 .modules-grid {
+        grid-template-columns: 221px auto;
+        column-gap: 0;
+        row-gap: 16px;
+    }
+
+    .hrone-2026 .mega-menu-grid .vertical-links {
+        gap: 16px;
+    }
+
+    .hrone-2026 .col-links.marketplace {
+        display: block;
+    }
+
+    .hrone-2026 .col-links.marketplace .link-group {
+        margin-bottom: 38px;
+    }
+
+    .hrone-2026 .col-links.marketplace .link-group:last-child {
+        margin-bottom: 0;
+    }
+
+    .hrone-2026 .mega-menu-grid .btn-main,
+    .hrone-2026 .tools-card .btn-main {
+        padding: 12px 24px;
+        line-height: 18px;
+        font-weight: 500;
+        margin-top: 30px;
+    }
+
+    .hrone-2026 .ai-menu-grid {
+        grid-template-columns: 1fr 1px 1fr;
+        column-gap: 60px;
+        padding: 13px 32px 24px;
+    }
+
+    .hrone-2026 .ai-col {
+        gap: 30px;
+    }
+
+    .hrone-2026 .ai-card {
+        width: fit-content;
+        padding: 26px 40px 0 26px;
+        border-radius: 13px;
+    }
+
+    .hrone-2026 .ai-card .card-header {
+        justify-content: flex-start;
+        gap: 15px;
+    }
+
+    .hrone-2026 .ai-card .card-title {
+        gap: 15px;
+    }
+
+    .hrone-2026 .ai-card .card-title .hrone-h3 {
+        font-size: 25px;
+        line-height: 30px;
+    }
+
+    .hrone-2026 .ai-card .card-title span {
+        font-size: 13px;
+        font-weight: 500;
+    }
+
+    .hrone-2026 .ai-card .btn-main {
+        font-size: 13px;
+        font-weight: 700;
+        line-height: 15px;
+        padding: 9px 32px;
+    }
+
+    .hrone-2026 .ai-card .card-preview img {
+        width: 303px;
+        height: 163px;
+        object-fit: cover;
+        object-position: top;
+    }
+
+    .hrone-2026 .ai-links-vertical {
+        gap: 14px;
+    }
+
+    .hrone-2026 .ai-link {
+        font-weight: 400;
+        line-height: 26px;
+    }
+
+    .hrone-2026 .ai-links-grid {
+        grid-template-columns: 247px auto;
+        gap: 16px 0;
+    }
+
+    .hrone-2026 .ai-links-grid .menu-item {
+        padding: 0;
+        gap: 10px;
+        font-weight: 400;
+        line-height: 26px;
+    }
+
+    .hrone-2026 .ai-card .card-title span {
+        line-height: normal;
+    }
+
+    .hrone-2026 .ai-links-grid .menu-item img {
+        width: 30px;
+        height: 30px;
+        padding: 7px;
+    }
+
+    .hrone-2026 .resources-sidebar {
+        padding-top: 28px;
+    }
+
+    .hrone-2026 .hrone-mega-menu .resources-sidebar .col-title,
+    .hrone-2026 .hrone-mega-menu .resources-content .col-title {
+        line-height: 22px;
+    }
+
+    .hrone-2026 .hrone-mega-menu .resources-sidebar .col-title {
+        margin-bottom: 18px;
+    }
+
+    .hrone-2026 .resources-sidebar .tab-item a {
+        padding: 8px;
+        line-height: 22px;
+    }
+
+    .hrone-2026 .resources-content {
+        padding-top: 28px;
+    }
+
+    .hrone-2026 .hrone-mega-menu .resources-content .col-title {
+        margin-bottom: 28px;
+    }
+
+    .hrone-2026 .resources-layout .panel-grid {
+        grid-template-columns: 364px 1fr;
+        gap: 0;
+    }
+
+    .hrone-2026 .resources-layout .featured-col {
+        padding-right: 43px;
+    }
+
+    .hrone-2026 .resources-layout .featured-title {
+        margin-top: 29px;
+    }
+
+    .hrone-2026 .resources-layout .links-col {
+        padding-left: 41px;
+        margin-top: 50px;
+    }
+
+    .hrone-2026 .resources-layout .blog-links-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 6px;
+        align-items: start;
+    }
+
+    .hrone-2026 .resources-layout .header-blog-card {
+        line-height: 20px;
+    }
+
+    .hrone-2026 .tools-menu-grid {
+        grid-template-columns: 446fr 236fr 236fr 211fr;
+        column-gap: 24px;
+    }
+
+    .hrone-2026 .tools-menu-grid .tools-col {
+        padding-right: 25px;
+    }
+
+    .hrone-2026 .tools-menu-grid .tools-col:last-child {
+        padding-right: 0;
+    }
+
+    .hrone-2026 .tools-menu-grid .tool-link {
+        font-weight: 400;
+        line-height: 23px;
+    }
+
+    .hrone-2026 .tools-col .link-group {
+        margin-bottom: 30px;
+    }
+
+    .hrone-2026 .tools-col .link-group:last-child .tool-link:last-child {
+        margin-bottom: 0;
+    }
+
+    .hrone-2026 .letter-links-grid {
+        grid-template-columns: 203px 203px;
+        column-gap: 15px;
+    }
+
+    .hrone-2026 .tools-card {
+        gap: 15px;
+    }
+
+    .hrone-2026 .mega_menu-logo {
+        margin-top: 20px;
+    }
+
+    .hrone-2026 .mega-menu-footer {
+        border-top: 0;
+        padding: 20px 0;
+        justify-content: flex-start;
+        gap: 48px;
+    }
+
+    .hrone-2026 .mega-menu-footer .footer-label {
+        font-weight: 400;
+        line-height: 22px;
+    }
+
+    .hrone-2026 .mega-menu-footer .footer-logos {
+        flex: 1;
+        justify-content: space-between;
+        gap: 0;
+    }
+
+    .hrone-2026 .mega_menu-logo .btn-outline-small {
+        padding: 10px 22px;
+        line-height: 24px;
+        gap: 6px;
+    }
+
+    .hrone-2026 .mega_menu-logo .btn-outline-small span {
+        font-weight: 500;
+    }
+}
+
+.hrone-2026 .hrone-mobile-resources .hrresourec_dropdown_right_grid .buttons a.btn-main {
+    color: #fff !important;
+    font-size: 14px !important;
+}
+
+.hrone-2026 .hrone-mobile-resources .propel-date_grid .propel-location_grid > div {
+    font-size: 16px;
+    line-height: 1.3;
+    font-weight: 600;
+    color: #16201a;
+}
+
+.hrone-2026 .propel-sub-menu .propel-date_grid {
+    margin: 16px 0 8px;
+    padding: 10px;
+    gap: 14px !important;
+    border-radius: 12px;
+}
+
+.hrone-2026 .propel-sub-menu .propel-date_grid .event-numword {
+    min-width: 64px;
+    padding: 8px 12px;
+    border-radius: 10px;
+}
+
+.hrone-2026 .propel-sub-menu .propel-date_grid .event-numword > span:first-child {
+    font-size: 20px;
+}
+
+.hrone-2026 .propel-sub-menu .propel-date_grid .event-numword > span:last-child {
+    font-size: 14px;
+}
+
+.hrone-2026 .propel-sub-menu .propel-location_grid span {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-top: 4px;
+}
+
+.hrone-2026 .propel-sub-menu .propel-location_grid span img {
+    width: 11px;
+    height: auto;
+}
+
+.hrone-2026 .propel-sub-menu .propel-location_grid span p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.3;
+    color: #6b6b6b;
+}
+
+.hrone-2026 .hrone-mobile-resources .hrresourec_commune_grid > img {
+    filter: none;
+}
+
+#searchExpansionBar.search-expansion-bar {
+    background: #fffaf0;
+    border-bottom: 1px solid rgba(20, 40, 25, 0.1);
+}
+
+.hrone-2026 .hrone-mobile-resources .hrresourec_dropdown_right_grid > .hrone-h4:last-child {
+    display: block;
+    width: auto;
+    padding-left: 0;
+}
+
+.hrone-2026 .hrone-mobile-resources .hrresourec_dropdown_right_grid .hrone-h4 a {
+    line-height: 1.2 !important;
+    margin: 0;
+}
+
+.hrone-2026 .propel-sub-menu .hrresourec_commune_grid .hrone-h5 {
+    color: var(--h1toh6);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+/* ── menu design system (2026-12-23) ────────────────────────────────────────
+   Everything above this line is the live stylesheet, unchanged. The live menus set
+   headings at 20px and links at 18px, both in brand green: the two levels are nearly the
+   same size and the same colour, so recolouring alone can't make a hierarchy (all green
+   and all ink both read flat). The system below works the way product menus usually do:
+
+   1. Hierarchy from size and case: headings become small uppercase labels, links a
+      comfortable 16px. Colour only supports it.
+   2. Neutral text, colour in small doses: the text is a soft, green-tinted dark rather
+      than black, and the brand green goes into the icons, a repeated small mark.
+   3. Interaction is the only state that changes colour: hover/focus turns text green and
+      fills the icon tile. Weight never changes, so nothing shifts under the cursor. */
+
+.hrone-2026 {
+    --m-text: #2b3a31;                     /* links: dark, but tinted toward the brand */
+    --m-label: #6f7b72;                    /* group labels: quiet, still ≥4.5:1 on cream */
+    --m-green: #0e5a38;                    /* hover, focus, selected */
+    --m-icon: #3d7a5c;                     /* icons at rest: the brand, a step lighter */
+    --m-tile: #ffffff;
+    --m-tile-line: rgba(14, 90, 56, 0.14);
+    --m-tint: #ebf4ee                      /* hover / selected surface */
+}
+
+/* group labels */
+.hrone-2026 .hrone-mega-menu .col-title {
+    color: var(--m-label);
+    font-size: 12.5px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    margin-bottom: 20px
+}
+/* labels that sit inside a column (Mobile App, Our Clients, Policy…) get room above */
+.hrone-2026 .link-group + .link-group .col-title,
+.hrone-2026 .tools-col .link-group + .link-group .col-title {
+    margin-top: 8px
+}
+
+/* headline text: card titles and the featured article keep their size, in the text colour */
+.hrone-2026 .card-title .hrone-h3,
+.hrone-2026 .resources-layout .featured-title,
+.hrone-2026 .resources-layout .featured-title a {
+    color: var(--m-text)
+}
+.hrone-2026 .resources-layout .featured-desc {
+    color: var(--m-label)
+}
+
+/* links */
+.hrone-2026 .menu-item,
+.hrone-2026 .menu-item span,
+.hrone-2026 .ai-link,
+.hrone-2026 .ai-links-grid .menu-item,
+.hrone-2026 .tools-menu-grid .tool-link,
+.hrone-2026 .resources-sidebar .tab-item a,
+.hrone-2026 .header-blog-card {
+    color: var(--m-text);
+    transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease
+}
+.hrone-2026 .menu-item,
+.hrone-2026 .mega-menu-grid .menu-item,
+.hrone-2026 .ai-link,
+.hrone-2026 .ai-links-grid .menu-item {
+    font-size: 16px;
+    font-weight: 500
+}
+.hrone-2026 .header-blog-card {
+    font-size: 15px;
+    line-height: 1.45
+}
+.hrone-2026 .menu-item:hover,
+.hrone-2026 .menu-item:hover span,
+.hrone-2026 .ai-link:hover,
+.hrone-2026 .ai-links-grid .menu-item:hover,
+.hrone-2026 .tools-menu-grid .tool-link:hover,
+.hrone-2026 .resources-sidebar .tab-item a:hover,
+.hrone-2026 .resources-layout .featured-title a:hover {
+    color: var(--m-green);
+    font-weight: 500
+}
+.hrone-2026 .hrone-mega-menu a:focus-visible {
+    outline: 2px solid var(--m-green);
+    outline-offset: 3px;
+    border-radius: 4px
+}
+
+/* selected Resources tab: state, so it is green at rest */
+.hrone-2026 .resources-sidebar .tab-item.active {
+    background-color: var(--m-tint)
+}
+.hrone-2026 .resources-sidebar .tab-item.active a {
+    color: var(--m-green)
+}
+
+/* article links: reserve the hover border so the text never nudges */
+.hrone-2026 .header-blog-card {
+    border: 1px solid transparent;
+    border-radius: 8px
+}
+.hrone-2026 .header-blog-card:hover {
+    color: var(--m-green);
+    font-weight: 400;
+    background: var(--m-tint);
+    border-color: var(--m-tile-line)
+}
+
+/* icon tile, used for every icon in the menus: white with a faint green edge, the glyph
+   in brand green; on hover the tile fills and the glyph deepens */
+.hrone-2026 .hn-ico {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    box-sizing: border-box;
+    border: 1px solid var(--m-tile-line);
+    border-radius: 8px;
+    background: var(--m-tile);
+    box-shadow: 0 1px 2px rgba(14, 90, 56, 0.06);
+    transition: background-color 0.15s ease, border-color 0.15s ease
+}
+.hrone-2026 .hn-ico::before {
+    content: "";
+    width: 16px;
+    height: 16px;
+    background: var(--m-icon);
+    -webkit-mask: var(--ico) center / contain no-repeat;
+    mask: var(--ico) center / contain no-repeat;
+    transition: background-color 0.15s ease
+}
+.hrone-2026 .menu-item:hover .hn-ico {
+    background: var(--m-tint);
+    border-color: rgba(14, 90, 56, 0.28)
+}
+.hrone-2026 .menu-item:hover .hn-ico::before {
+    background: var(--m-green)
+}
+
+/* agent links gain a tile, so they lay out like every other icon row */
+.hrone-2026 .ai-link {
+    display: flex;
+    align-items: center;
+    gap: 12px
+}
+.hrone-2026 .ai-links-vertical {
+    gap: 16px
+}
+.hrone-2026 .ai-link:hover .hn-ico {
+    background: var(--m-tint);
+    border-color: rgba(14, 90, 56, 0.28)
+}
+.hrone-2026 .ai-link:hover .hn-ico::before {
+    background: var(--m-green)
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+    .hrone-2026 .menu-item,
+    .hrone-2026 .mega-menu-grid .menu-item,
+    .hrone-2026 .ai-link,
+    .hrone-2026 .ai-links-grid .menu-item {
+        font-size: 15px
+    }
+    .hrone-2026 .hn-ico {
+        width: 26px;
+        height: 26px;
+        border-radius: 7px
+    }
+    .hrone-2026 .hn-ico::before {
+        width: 14px;
+        height: 14px
+    }
+}
